@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <!-- SDK oficial do Model Context Protocol para C# (mantido pela Microsoft + Anthropic).
+         Versão fixada de propósito: o SDK ainda evolui rápido e quebra API entre previews. -->
+    <PackageReference Include="ModelContextProtocol.AspNetCore" Version="0.3.0-preview.4" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Atlas.Core\Atlas.Core.csproj" />
+  </ItemGroup>
+</Project>
