@@ -13,6 +13,11 @@ com um servidor MCP em .NET, ingestão via Kafka e busca vetorial no pgvector.**
 
 ![Atlas chat](docs/images/atlas-1.png)
 
+
+### 🔴 [Demo ao vivo](https://atlas-mcp-beta.vercel.app)
+
+<sub>Frontend em modo demo na Vercel: chat com trace das tools MCP, documentos e busca vetorial, com dados simulados. A arquitetura completa (.NET, mensageria, banco vetorial) roda com <code>docker compose up</code>.</sub>
+
 </div>
 
 > 🇺🇸 **TL;DR for recruiters:** A RAG-based engineering assistant built around the **Model Context Protocol**.
